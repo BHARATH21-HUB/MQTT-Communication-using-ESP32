@@ -247,9 +247,9 @@ void loop()
 
 <img width="1919" height="1138" alt="Screenshot 2026-08-21 111842" src="https://github.com/user-attachments/assets/5413e6a3-f5fa-4156-9a45-a2ea69323872" />
 
-<img width="1920" height="1200" alt="Screenshot 2026-08-21 111751" src="https://github.com/user-attachments/assets/83ebce57-1f3d-45c1-afd4-85329ee2fb7f" />
+<img width="1920" height="988" alt="Screenshot 2026-08-21 111751" src="https://github.com/user-attachments/assets/973749c7-1403-41f7-930d-05c7d1f9fa8b" />
 
-<img width="1920" height="1200" alt="Screenshot 2026-08-21 111731" src="https://github.com/user-attachments/assets/52323118-f0a6-429d-a401-1f2600207af4" />
+<img width="1920" height="983" alt="Screenshot 2026-08-21 111731" src="https://github.com/user-attachments/assets/1e67964d-153f-480a-9148-4f6b6eefbcdc" />
 
 # Result
 
